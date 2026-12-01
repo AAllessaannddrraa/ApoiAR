@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<h2>Gerenciamento de Pacientes</h2>
+<p>Lista de todos os pacientes cadastrados.</p>
+<ul>
+    <!-- Exemplo de lista, que será preenchida dinamicamente -->
+    <li>Nome do Paciente - Idade - Endereço</li>
+</ul>
+<a href="{{ url_for('user_bp.add_patient') }}" class="btn">Adicionar Novo Paciente</a>
+{% endblock %}

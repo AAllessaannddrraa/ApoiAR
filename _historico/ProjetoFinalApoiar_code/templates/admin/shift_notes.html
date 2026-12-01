@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<h2>Notas de Turno</h2>
+<p>Registro de notas para troca de informações entre cuidadores nos turnos.</p>
+<ul>
+    <!-- Exemplo de notas, que será preenchido dinamicamente -->
+    <li>Data - Nome do Paciente - Nota</li>
+</ul>
+<form method="POST" action="{{ url_for('shift_bp.add_note') }}">
+    <label for="note">Adicionar Nota:</label>
+    <textarea name="note" rows="4" required></textarea>
+    <button type="submit">Adicionar Nota</button>
+</form>
+{% endblock %}

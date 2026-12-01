@@ -1,0 +1,7 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<h2>Bem-vindo ao Sistema de Apoio Domiciliário - Apoiar</h2>
+<p>Este sistema permite gerenciar pacientes, cuidadores e organizar turnos para oferecer um suporte domiciliar eficiente.</p>
+<a href="{{ url_for('auth_bp.login') }}" class="btn">Entrar no sistema</a>
+{% endblock %}

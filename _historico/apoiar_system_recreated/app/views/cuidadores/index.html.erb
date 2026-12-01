@@ -1,0 +1,26 @@
+<div class="container mt-4">
+  <h1 class="mb-4">Lista de Cuidadores</h1>
+  <table class="table table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th>Nome</th>
+        <th>Contato</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @cuidadores.each do |cuidador| %>
+        <tr>
+          <td><%= cuidador.nome %></td>
+          <td><%= cuidador.numero_contato %></td>
+          <td>
+            <%= link_to 'Mostrar', cuidador, class: 'btn btn-info btn-sm' %>
+            <%= link_to 'Editar', edit_cuidador_path(cuidador), class: 'btn btn-warning btn-sm' %>
+            <%= link_to 'Excluir', cuidador, method: :delete, data: { confirm: 'Tem certeza?' }, class: 'btn btn-danger btn-sm' %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+  <%= link_to 'Novo Cuidador', new_cuidador_path, class: 'btn btn-success' %>
+</div>

@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<h2>Login</h2>
+<form method="POST" action="{{ url_for('auth_bp.login') }}">
+    <label for="username">Usuário:</label>
+    <input type="text" name="username" required>
+    <label for="password">Senha:</label>
+    <input type="password" name="password" required>
+    <button type="submit">Entrar</button>
+</form>
+{% endblock %}

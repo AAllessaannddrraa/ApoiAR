@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<h2>Gerenciamento de Cuidadores</h2>
+<p>Lista de todos os cuidadores cadastrados.</p>
+<ul>
+    <!-- Exemplo de lista, que será preenchida dinamicamente -->
+    <li>Nome do Cuidador - Especialização</li>
+</ul>
+<a href="{{ url_for('user_bp.add_caregiver') }}" class="btn">Adicionar Novo Cuidador</a>
+{% endblock %}

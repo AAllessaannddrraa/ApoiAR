@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apoiar - Gestão de Apoio Domiciliário</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Apoiar</h1>
+        <nav>
+            <a href="{{ url_for('user_bp.dashboard') }}">Dashboard</a>
+            <a href="{{ url_for('auth_bp.logout') }}">Sair</a>
+        </nav>
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <p>&copy; 2024 Apoiar. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
